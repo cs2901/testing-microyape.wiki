@@ -36,12 +36,17 @@
 * User selects output language
 * User inputs the word they want to translate
 * YaPay Dictionary terminates the program.
+
 END USE CASE
 
 **Extensions:**
 
 * Word input does not have a translation
-* Return step 2
+
+END USE CASE
+* Language does not exist in translator
+
+END USE CASE
 
 # Glossary
 * User: A person who wants to translate a word from English to Spanish, German or French.
