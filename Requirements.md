@@ -8,7 +8,7 @@
 * Only one word
 * Only English to Spanish, German or French
 * Java
-* Only translates words that are in Google's translate API
+* Only translates words that are in dictionary
 
 # User Story
 
