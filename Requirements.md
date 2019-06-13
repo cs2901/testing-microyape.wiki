@@ -11,8 +11,17 @@
 * Only translates words that are in Google's translate API
 
 # User Story
+
+### Must-Have
 * As a user I can translate words from English to Spanish, German or French.
 * As a user I can learn new words
+
+### Nice-to-Have
+* As a user I can translate words to a wide variety of languages
+* As a user I can translate full sentences
+
+### Out-of-Scope
+* As a user I can translate words from every language in the world
 
 # Use Case
 **System:** YaPay Dictionary
