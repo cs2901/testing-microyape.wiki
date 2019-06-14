@@ -44,4 +44,4 @@ END USE CASE
 END USE CASE
 
 # Glossary
-* User: A person who wants to translate a word from English to Spanish, German or French.
+* User: A person who wants to translate a word from English to Spanish, German and French.
