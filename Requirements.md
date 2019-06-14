@@ -23,9 +23,9 @@
 * As a user I can translate sentences
 
 # Use Case
-**System:** YaPay Dictionary
+**System:** Dictionary
 
-**Use Case:** UC01 Translate words to another language
+**Use Case:** UC01 Translate a word to other languages
 
 **Actor:** User
 
@@ -33,13 +33,14 @@
 
 * User runs the program
 * User inputs the word they want to translate
-* YaPay Dictionary terminates the program.
+* Dictionary gives translations
+* Dictionary terminates the program
 
 END USE CASE
 
 **Extensions:**
 
-* Word input does not have a translation
+* Word input does not exists in dictionary
 
 END USE CASE
 
