@@ -7,7 +7,7 @@
 * Only one word
 * Only English to Spanish, German and French
 * Java
-* Only translates words that are in dictionary
+* Only translates existing words
 
 # User Story
 
