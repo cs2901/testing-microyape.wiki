@@ -32,8 +32,8 @@
 
 * User runs the program
 * User inputs the language they are writing in
-* User inputs the word they want to translate
 * User inputs the language they want to translate to
+* User inputs the word they want to translate
 * Dictionary gives translations
 * Dictionary terminates the program
 
