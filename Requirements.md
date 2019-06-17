@@ -1,11 +1,9 @@
 # Functional Requirements
-* Translate a word from English to Spanish, German and French.
+* Translate a word from any language to another one.
 * Input a word.
-* Output all translations.
+* Output the translated word.
 
 # Non-functional Requirements
-* Only one word
-* Only English to Spanish, German and French
 * Java
 * Only translates existing words
 
